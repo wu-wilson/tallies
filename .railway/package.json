@@ -1,0 +1,8 @@
+{
+  "name": "tallies-railway",
+  "private": true,
+  "description": "Railway infrastructure as code for tallies",
+  "dependencies": {
+    "railway": "^3.22.0"
+  }
+}

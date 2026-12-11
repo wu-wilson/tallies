@@ -117,4 +117,4 @@ Every variable ships with a working default except `ANTHROPIC_API_KEY`, which is
 | -------------- | ------------------------------------- | --------------------------------------------------------- |
 | `DATABASE_URL` | `postgresql://localhost:5432/tallies` | Postgres connection. Cleanup fails loudly if unreachable. |
 
-Schedule is defined in `cron/railway.json` via `cronSchedule` (currently `0 9 * * 0` — Sundays at 09:00 UTC).
+Schedule is defined in `.railway/railway.ts` via `cronSchedule` (currently `0 9 * * 0` — Sundays at 09:00 UTC).
